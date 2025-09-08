@@ -1,0 +1,33 @@
+# Private files - DO NOT COMMIT
+A_AS_MODGRD.pdf
+*.pdf
+
+# Output directories with private data
+output/
+extracted_tables/
+test_output/
+combined_output/
+
+# Virtual environment
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Excel files that may contain private data
+*.xlsx
+*.xls
+
+# CSV files that may contain private data (except examples)
+*.csv
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
